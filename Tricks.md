@@ -1,10 +1,10 @@
 ##### Table of Content
 
-[dev environment](#dev environment)
+[dev environment](#dev_environment)
 
 [tools](#tools)
 
-# dev environment
+# dev_environment
 ## how to force git to remember username and password
 putting these into ~/.netrc
 ```shell
