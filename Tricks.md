@@ -4,7 +4,7 @@
 
 [tools](#tools)
 
-# dev_environment
+# dev environment
 ## how to force git to remember username and password
 putting these into ~/.netrc
 ```shell
