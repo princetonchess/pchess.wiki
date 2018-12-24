@@ -1,6 +1,5 @@
-:toc: macro
-:toc-title:
-:toclevels: 99
+__TOC__
+
 
 # dev environment
 ## how to force git to remember username and password
