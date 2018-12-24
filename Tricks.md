@@ -1,5 +1,7 @@
 
-__TOC__
+//:toc: macro
+:toc: preamble
+:css-signature: demo
 
 # dev environment
 ## how to force git to remember username and password
