@@ -15,4 +15,10 @@ password xxxx
 echo -en "\e[8;60;160t";
 ```
 
+# tools
+## compare binary files
+```shell
+$ cmp -bl file1 file2
+```
+
 
