@@ -1,5 +1,6 @@
-
-__TOC__ 
+Table of Content
+[dev environment](#dev environment)
+[tools](#tools)
 
 # dev environment
 ## how to force git to remember username and password
